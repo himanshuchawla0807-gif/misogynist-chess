@@ -1,0 +1,20 @@
+name: Review guest wins
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '8,23,38,53 * * * *'
+permissions:
+  contents: read
+concurrency: guest-results
+jobs:
+  review:
+    if: github.repository == 'himanshuchawla0807-gif/misogynist-chess' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node moderate.js
+        env:
+          BOARD_PASSWORD: ${{ secrets.BOARD_PASSWORD }}

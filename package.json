@@ -1,0 +1,22 @@
+{
+  "name": "misogynist-chess",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node --test test.js",
+    "build": "node build.js"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/fraunces": "^5.3.2",
+    "chess.js": "^1.4.0",
+    "esbuild": "^0.28.2",
+    "htmlgamekit": "^2.6.0",
+    "lucide": "^1.96.0",
+    "peerjs": "^1.5.5"
+  },
+  "private": "true"
+}
